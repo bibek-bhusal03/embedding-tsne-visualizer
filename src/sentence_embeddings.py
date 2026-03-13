@@ -14,7 +14,7 @@ OUTPUT_DIR = "outputs"
 os.makedirs(INPUT_DIR, exist_ok=True)
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-N_PER_CLASS = 8          # small number → faster; increase if you want more points
+N_PER_CLASS = 8         
 PERPLEXITY = 10
 
 # ────────────────────────────────────────────────
