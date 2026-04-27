@@ -103,5 +103,4 @@ MIT
 
 ---
 
-Happy embedding & clustering!  
 If you find interesting clusters or want to extend this (PCA + UMAP, interactive Plotly version, etc.), feel free to open issues / PRs.
